@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>採用支援サービスLP</title>
+<meta name="claude:search" content="小規模企業向け採用支援サービスのランディングページ。求人票の作成から候補者探し、面談調整、条件提示までの採用実務を月額固定で引き受けるサービスの内容、料金、実績、進め方、提供者プロフィール（元サンフレッチェ広島ユース）、よくある質問を一枚で紹介し、メールや電話での相談につなげる。ベージュの地にチャコールの帯、大きな斜体の英字見出しを重ねたスポーツブランド風の構成。">
+<meta name="description" content="人事担当がいない会社の採用実務を、まるごと担う採用支援。月額20万円（税別）、成功報酬なし。求人票の作成から条件提示までを伴走します。提供：桂 陸人（株式会社WiRM 代表／元リクルート）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,600;1,700;1,800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4efe8;--paper:#ffffff;--ink:#3a3932;--sub:#6b685e;--beige:#bcad99;--line:#ddd4c7;--green:#14291f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/2 "Zen Kaku Gothic New","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;letter-spacing:.05em;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.cbox dd{word-break:auto-phrase}
+a{color:inherit}
+svg{max-width:100%}
+.band{position:relative;padding-block:clamp(64px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));overflow:hidden}
+.wrap{max-width:1180px;margin-inline:auto;position:relative}
+.en{font-family:Poppins,sans-serif;font-style:italic;font-weight:800;letter-spacing:0}
+
+/* section head (WiRM style) */
+.sh .jp{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:700}
+.sh .jp::before{content:"";width:80px;height:1px;background:currentColor}
+.sh .en{display:block;font-size:clamp(52px,9vw,112px);line-height:1;margin-top:6px;padding-right:.12em;background:linear-gradient(100deg,#3a3932 0%,#8d8a80 35%,#3a3932 55%,#a19e94 80%,#3a3932 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ttl{font-size:clamp(24px,3.2vw,36px);line-height:1.6;font-weight:700;margin-top:22px}
+.lead{color:var(--sub);margin-top:16px;max-width:38em}
+.mark{position:absolute;font-family:Poppins,sans-serif;font-style:italic;font-weight:800;font-size:clamp(120px,20vw,280px);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--line);white-space:nowrap;pointer-events:none;user-select:none;letter-spacing:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:12px 28px;border-radius:4px;font-weight:700;text-decoration:none;font-size:15px;line-height:1.5;color:var(--ink);text-align:center}
+.btn small{display:block;font-size:12px;font-weight:500}
+.btn span{display:block}
+.btn.be{background:var(--beige)}
+.btn.wh{background:var(--paper)}
+.btn:hover{filter:brightness(1.05)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--beige);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff}
+header .in{display:flex;align-items:center;gap:14px;padding:14px max(4vw,16px)}
+.logo{display:flex;align-items:baseline;gap:12px;text-decoration:none;flex:none;line-height:1.2}
+.logo .en{font-size:clamp(20px,2.4vw,28px)}
+.logo small{font-size:13px;opacity:.8;letter-spacing:.08em}
+nav{display:flex;gap:2px;margin-left:auto}
+nav a{text-decoration:none;font-size:13.5px;padding:10px 10px;white-space:nowrap;opacity:.88}
+nav a:hover{opacity:1;text-decoration:underline}
+.tel{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-family:Poppins,sans-serif;font-style:italic;font-weight:700;font-size:16px;letter-spacing:.02em;min-height:44px;flex:none;margin-left:8px}
+.nw{display:inline-block;white-space:nowrap}
+.badge b .nw{display:inline-block;margin:0;font-size:inherit;color:inherit}
+.tel svg{width:18px;height:18px}
+.cbtns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+.cbtns .btn{margin-top:0}
+header .btn{min-height:44px;padding:8px 18px;font-size:14px;flex:none}
+@media(max-width:1080px){nav{display:none}.tel{margin-left:auto}}
+@media(max-width:600px){.tel span{display:none}}
+@media(max-width:480px){.logo small{display:none}}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding-top:clamp(40px,6vw,88px)}
+.hero .mark{right:-2vw;bottom:-0.18em;-webkit-text-stroke:1.5px rgba(255,255,255,.14)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}
+.hero h1{font-weight:900;font-size:clamp(32px,4.8vw,58px);line-height:1.35;transform:skewX(-8deg);transform-origin:left bottom;letter-spacing:.02em}
+.ribbon{display:inline-block;margin-top:22px;background:#fff;color:var(--ink);padding:6px 16px;font-size:clamp(14px,1.6vw,18px);transform:skewX(-8deg) rotate(-2deg)}
+.hero .lead{color:rgba(255,255,255,.82);margin-top:26px;font-size:16.5px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:6px 14px;font-size:14px;line-height:1.6}
+.facts b{font-size:18px;color:var(--beige);margin-inline:2px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.by{margin-top:24px;font-size:14px;color:rgba(255,255,255,.85);line-height:1.7}
+.art{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:500px;margin-inline:auto}}
+
+/* problem */
+.prob{background:var(--paper)}
+.prob .mark{right:-3vw;top:10px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.pc{background:var(--bg);border-radius:4px;padding:28px 26px}
+.pc .en{font-size:40px;line-height:1;color:var(--beige);display:block;margin-bottom:12px}
+.pc p{font-weight:700;font-size:17px;line-height:1.8}
+.fit{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.fit h3{font-size:15px;margin-right:6px}
+.fit span{background:var(--ink);color:#fff;border-radius:4px;padding:4px 14px;font-size:14px;line-height:1.8}
+
+/* service */
+.svc .mark{left:-2vw;bottom:-0.15em}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.sgrid div{background:var(--paper);border-radius:4px;padding:28px 24px}
+.sgrid .ic{width:46px;height:46px;color:var(--ink);margin-bottom:10px}
+.sgrid h3{font-size:18px;line-height:1.6}
+.sgrid p{color:var(--sub);margin-top:6px;font-size:15px;line-height:1.9}
+
+/* price */
+.price{background:var(--green);color:#fff}
+.price .mark{right:-2vw;top:0;-webkit-text-stroke:1.5px rgba(255,255,255,.1)}
+.price .sh .en{background:none;color:#fff}
+.price .lead{color:rgba(255,255,255,.78)}
+.pgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);margin-top:44px;align-items:start}
+@media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.ptag{background:var(--bg);color:var(--ink);border-radius:4px;padding:clamp(26px,3vw,40px)}
+.ptag .per{font-weight:700;font-size:15px}
+.ptag .amt{font-weight:900;font-size:clamp(48px,6.4vw,72px);line-height:1.15;letter-spacing:0}
+.ptag .amt small{font-size:18px;font-weight:700;margin-left:4px}
+.ptag ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:20px}
+.ptag li{display:flex;gap:10px;align-items:flex-start;line-height:1.7}
+.ptag li svg{flex:none;margin-top:4px}
+.cmp h3{font-size:18px}
+.bars{margin-top:20px;display:grid;gap:24px}
+.lab{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;font-size:14.5px;margin-bottom:8px;line-height:1.6}
+.lab b{font-size:18px}
+.track{height:34px;background:rgba(255,255,255,.08);border-radius:2px;position:relative;overflow:hidden}
+.fill{position:absolute;inset:0 auto 0 0}
+.fill.us{background:var(--beige)}
+.fill.lo{background:#e8e1d6}
+.fill.hi{background:repeating-linear-gradient(135deg,#e8e1d6 0 6px,#b9b2a6 6px 12px)}
+.note{font-size:14px;color:rgba(255,255,255,.72);margin-top:20px;line-height:1.9}
+
+/* case */
+.case{background:var(--paper)}
+.case .mark{right:-2vw;bottom:-0.15em}
+.case .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:end}
+@media(max-width:860px){.case .wrap{grid-template-columns:minmax(0,1fr)}}
+.cbox{background:var(--bg);border-radius:4px;padding:clamp(26px,3vw,40px);position:relative}
+.cbox dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 22px}
+.cbox dt{font-size:13.5px;color:var(--sub);padding-top:3px}
+.cbox dd{margin:0;font-weight:700;font-size:17px;line-height:1.7}
+.cbox dd.big{font-weight:900;font-size:clamp(28px,3.6vw,40px);line-height:1.3}
+
+/* flow */
+.flow .mark{left:-2vw;top:0}
+.steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:s}
+.steps li{background:var(--paper);border-radius:4px;padding:24px 18px;counter-increment:s}
+.steps li::before{content:"STEP " counter(s);display:block;font-family:Poppins,sans-serif;font-style:italic;font-weight:800;font-size:22px;line-height:1.2;color:var(--beige);margin-bottom:8px;letter-spacing:0}
+.steps h3{font-size:16.5px;line-height:1.6}
+.steps p{font-size:14px;color:var(--sub);margin-top:6px;line-height:1.85}
+.steps li.free{background:var(--ink);color:#fff}
+.steps li.free p{color:rgba(255,255,255,.8)}
+@media(max-width:1000px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:6.2em minmax(0,1fr);column-gap:12px}.steps li::before{grid-row:span 2;margin:2px 0 0}}
+
+/* profile */
+.prof{background:var(--paper)}
+.prof .diag{position:absolute;inset:auto 0 0 0;height:70%;background:var(--bg);clip-path:polygon(100% 0,100% 100%,0 100%,0 62%)}
+.prof .mark{left:-2vw;top:20px}
+.pgrid2{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,72px);align-items:start;margin-top:40px}
+@media(max-width:900px){.pgrid2{grid-template-columns:minmax(0,1fr)}}
+.role{font-size:15px}
+.name{font-weight:900;font-size:clamp(38px,5vw,56px);line-height:1.2;letter-spacing:.08em}
+.name small{display:block;font-size:14px;font-weight:500;color:var(--sub);letter-spacing:.14em;margin-top:6px}
+.badge{margin-top:24px;background:var(--ink);color:#fff;border-radius:4px;padding:20px 22px;position:relative;overflow:hidden}
+.badge .num{position:absolute;right:10px;bottom:-22px;font-family:Poppins,sans-serif;font-style:italic;font-weight:800;font-size:120px;line-height:1;color:var(--beige);opacity:.35;letter-spacing:0}
+.badge b{display:block;font-size:clamp(19px,2.2vw,23px);line-height:1.5;position:relative}
+.badge span{display:block;margin-top:4px;font-size:14.5px;color:rgba(255,255,255,.85);position:relative}
+.sns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.sns a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:4px;text-decoration:none;font-size:14px;background:var(--bg);border:1px solid var(--line)}
+.sns a:hover{border-color:var(--ink)}
+.sns svg{width:18px;height:18px}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{position:relative;padding:0 0 24px 34px}
+.tl li::before{content:"";position:absolute;left:5px;top:12px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tl li::after{content:"";position:absolute;left:11px;top:30px;bottom:4px;width:2px;background:var(--line)}
+.tl li:last-child::after{display:none}
+.tl li.star::before{background:var(--beige);border-color:var(--beige);width:18px;height:18px;left:3px;top:10px}
+.tl li.star h3{font-size:clamp(19px,2.2vw,22px)}
+.tl h3{font-size:17px;line-height:1.7}
+.tl p{color:var(--sub);font-size:15px;line-height:1.9;margin-top:2px}
+.why{margin-top:10px;background:var(--bg);border-radius:4px;padding:24px 26px}
+.why h3{font-size:18px}
+.why p{margin-top:8px;font-size:15.5px}
+
+/* faq */
+.faq .mark{right:-2vw;top:0}
+.qa{margin-top:40px;display:grid;gap:12px;max-width:880px}
+details{background:var(--paper);border-radius:4px}
+summary{cursor:pointer;list-style:none;padding:20px 56px 20px 22px;font-weight:700;position:relative;line-height:1.7}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q.";font-family:Poppins,sans-serif;font-style:italic;font-weight:800;color:var(--beige);margin-right:10px;font-size:20px;letter-spacing:0}
+summary::after{content:"";position:absolute;right:24px;top:50%;width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details .a{padding:0 22px 22px 54px;color:var(--sub);font-size:15.5px}
+
+/* cta */
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta .mark{left:50%;transform:translateX(-50%);bottom:-0.2em;-webkit-text-stroke:1.5px rgba(255,255,255,.12)}
+.cta .sh .jp{justify-content:center}
+.cta .sh .jp::after{content:"";width:80px;height:1px;background:currentColor}
+.cta .sh .en{background:none;color:#fff}
+.cta .ttl{transform:skewX(-6deg)}
+.cta .lead{color:rgba(255,255,255,.8);margin-inline:auto}
+.cta .btn{margin-top:32px;min-width:min(100%,340px);font-size:16px}
+.mail{margin-top:18px;font-size:14px;color:rgba(255,255,255,.85);overflow-wrap:anywhere;line-height:1.9}
+footer{background:#2c2b25;color:rgba(255,255,255,.7);font-size:13px;padding:24px 16px calc(84px + env(safe-area-inset-bottom,0px));text-align:center}
+footer .en{font-size:18px;color:#fff;display:block}
+
+/* floating */
+.floats{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:8px}
+.float.ph{background:var(--paper)}
+.float{background:var(--beige);color:var(--ink);border-radius:999px;padding:12px 24px;min-height:48px;font-weight:700;font-size:14.5px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.22);display:inline-flex;align-items:center;gap:8px}
+.float svg{width:18px;height:18px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <a class="logo" href="#top"><span class="en">Recruit Support</span><small>桂 陸人</small></a>
+    <nav aria-label="ページ内リンク">
+      <a href="#problem">こんな会社に</a>
+      <a href="#service">サービス内容</a>
+      <a href="#price">料金</a>
+      <a href="#case">実績</a>
+      <a href="#flow">進め方</a>
+      <a href="#profile">プロフィール</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <a class="tel" href="tel:08062669160"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .5 1.3 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.3.5 3c-.1 1.3-1.2 2.3-2.5 2.2C10.4 19 5 13.6 4.4 6c-.1-1.3.9-2.4 2.2-2.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>080-6266-9160</span></a>
+    <a class="btn be" href="#contact">相談する</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero band" aria-labelledby="h-hero">
+  <div class="mark" aria-hidden="true">Recruit</div>
+  <div class="wrap">
+    <div>
+      <h1 id="h-hero">人事担当がいない会社の採用実務を、まるごと担う採用支援</h1>
+      <p class="ribbon en">Hiring support for teams without HR.</p>
+      <p class="lead">求人票づくりから候補者探し、応募対応、面談調整、条件提示まで。社長や兼務の担当者が抱えている採用の実務を、月額固定で引き受けます。</p>
+      <ul class="facts">
+        <li>月額<b>20万円</b>（税別）</li>
+        <li>成功報酬<b>なし</b></li>
+        <li>最低期間<b>3ヶ月</b></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn be" href="#contact"><span><small>まずは30分</small>無料ヒアリングを申し込む</span></a>
+        <a class="btn wh" href="#price"><span><small>月額固定・成功報酬なし</small>料金を見る</span></a>
+      </div>
+      <p class="by">提供：桂 陸人（株式会社WiRM 代表／元リクルート）</p>
+    </div>
+    <svg class="art" viewBox="0 0 520 440" role="img" aria-label="求人票、面談の予定を入れたカレンダー、候補者カードを並べたイラスト">
+      <circle cx="300" cy="215" r="190" fill="#4a4840"/>
+      <!-- 求人票 -->
+      <ellipse cx="190" cy="410" rx="140" ry="12" fill="#1f1e1a" opacity=".55"/>
+      <g transform="rotate(-4 190 220)">
+        <rect x="70" y="40" width="240" height="350" rx="12" fill="#fbf8f4"/>
+        <rect x="70" y="40" width="240" height="56" rx="12" fill="#ece4d8"/>
+        <rect x="70" y="84" width="240" height="12" fill="#ece4d8"/>
+        <text x="94" y="76" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="22" fill="#3a3932">求人票</text>
+        <rect x="236" y="58" width="56" height="22" rx="11" fill="#bcad99"/>
+        <text x="264" y="74" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="12" fill="#3a3932">掲載中</text>
+        <text x="94" y="124" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="12" fill="#6b685e">仕事内容</text>
+        <rect x="94" y="134" width="192" height="8" rx="4" fill="#ddd4c7"/>
+        <rect x="94" y="150" width="160" height="8" rx="4" fill="#ddd4c7"/>
+        <text x="94" y="186" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="12" fill="#6b685e">求める人物像</text>
+        <rect x="94" y="196" width="180" height="8" rx="4" fill="#ddd4c7"/>
+        <rect x="94" y="212" width="130" height="8" rx="4" fill="#ddd4c7"/>
+        <text x="94" y="248" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="12" fill="#6b685e">条件</text>
+        <rect x="94" y="258" width="150" height="8" rx="4" fill="#ddd4c7"/>
+        <rect x="94" y="274" width="170" height="8" rx="4" fill="#ddd4c7"/>
+        <rect x="94" y="310" width="192" height="1.5" fill="#ddd4c7"/>
+        <rect x="94" y="330" width="80" height="30" rx="15" fill="#3a3932"/>
+        <text x="134" y="350" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="12" fill="#fff">応募する</text>
+      </g>
+      <!-- カレンダー -->
+      <g>
+        <rect x="300" y="40" width="190" height="168" rx="12" fill="#1f1e1a" opacity=".35" transform="translate(6 8)"/>
+        <rect x="300" y="40" width="190" height="168" rx="12" fill="#ffffff"/>
+        <rect x="300" y="40" width="190" height="40" rx="12" fill="#3a3932"/>
+        <rect x="300" y="68" width="190" height="12" fill="#3a3932"/>
+        <text x="318" y="66" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="14" fill="#fff">面談の予定</text>
+        <g fill="#efe9e0">
+          <rect x="316" y="94" width="26" height="22" rx="4"/><rect x="348" y="94" width="26" height="22" rx="4"/><rect x="380" y="94" width="26" height="22" rx="4"/><rect x="412" y="94" width="26" height="22" rx="4"/><rect x="444" y="94" width="26" height="22" rx="4"/>
+          <rect x="316" y="122" width="26" height="22" rx="4"/><rect x="380" y="122" width="26" height="22" rx="4"/><rect x="412" y="122" width="26" height="22" rx="4"/><rect x="444" y="122" width="26" height="22" rx="4"/>
+          <rect x="316" y="150" width="26" height="22" rx="4"/><rect x="348" y="150" width="26" height="22" rx="4"/><rect x="380" y="150" width="26" height="22" rx="4"/><rect x="444" y="150" width="26" height="22" rx="4"/>
+        </g>
+        <rect x="348" y="122" width="26" height="22" rx="4" fill="#bcad99"/>
+        <rect x="412" y="150" width="26" height="22" rx="4" fill="#bcad99"/>
+        <text x="316" y="194" font-family="Noto Sans JP, sans-serif" font-size="11.5" fill="#6b685e">日程調整済み</text>
+        <path d="M444 186l6 6 12-12" stroke="#3a3932" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- 候補者カード -->
+      <g>
+        <rect x="262" y="236" width="230" height="70" rx="12" fill="#1f1e1a" opacity=".35" transform="translate(6 8)"/>
+        <rect x="262" y="236" width="230" height="70" rx="12" fill="#ffffff"/>
+        <circle cx="296" cy="271" r="18" fill="#e6ddd0"/>
+        <circle cx="296" cy="265" r="7" fill="#3a3932"/>
+        <path d="M283 284a13 10 0 0 1 26 0z" fill="#3a3932"/>
+        <text x="326" y="264" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="13" fill="#3a3932">候補者 A</text>
+        <rect x="326" y="274" width="90" height="7" rx="3.5" fill="#ddd4c7"/>
+        <rect x="424" y="256" width="56" height="22" rx="11" fill="#3a3932"/>
+        <text x="452" y="271" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="11" fill="#fff">最終面談</text>
+      </g>
+      <g>
+        <rect x="262" y="322" width="230" height="70" rx="12" fill="#1f1e1a" opacity=".35" transform="translate(6 8)"/>
+        <rect x="262" y="322" width="230" height="70" rx="12" fill="#ffffff"/>
+        <circle cx="296" cy="357" r="18" fill="#efe6da"/>
+        <circle cx="296" cy="351" r="7" fill="#8a7a64"/>
+        <path d="M283 370a13 10 0 0 1 26 0z" fill="#8a7a64"/>
+        <text x="326" y="350" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="13" fill="#3a3932">候補者 B</text>
+        <rect x="326" y="360" width="70" height="7" rx="3.5" fill="#ddd4c7"/>
+        <rect x="424" y="342" width="56" height="22" rx="11" fill="#3a3932"/>
+        <text x="452" y="357" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-weight="700" font-size="11" fill="#fff">最終面談</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="prob band" id="problem" aria-labelledby="h-prob">
+  <div class="mark" aria-hidden="true">Problem</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp">こんな会社のための支援です</span><span class="en" aria-hidden="true">PROBLEM</span></div>
+    <h2 class="ttl" id="h-prob">採用が、本業の時間を削っていませんか</h2>
+    <div class="cols">
+      <div class="pc"><span class="en">1</span><p>採用を社長や他業務との兼務担当が回していて、本業を圧迫している</p></div>
+      <div class="pc"><span class="en">2</span><p>求人を出しても、応募対応や面談調整まで手が回らない</p></div>
+      <div class="pc"><span class="en">3</span><p>人材紹介会社は成功報酬が高く、気軽には頼めない</p></div>
+    </div>
+    <div class="fit">
+      <h3>対象の目安</h3>
+      <span>従業員5〜50名ほどの企業</span>
+      <span>自社HPや採用ページがまだ整っていない企業</span>
+      <span>日本側に採用専任がいない、外資系ブランドの日本法人</span>
+    </div>
+  </div>
+</section>
+
+<section class="svc band" id="service" aria-labelledby="h-svc">
+  <div class="mark" aria-hidden="true">Service</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp">サービス内容</span><span class="en" aria-hidden="true">SERVICE</span></div>
+    <h2 class="ttl" id="h-svc">採用の実務を、最初から最後まで代行・伴走します</h2>
+    <p class="lead">必要な作業だけを切り出すのではなく、採用活動の流れ全体を一緒に進めます。</p>
+    <div class="sgrid" id="svc"></div>
+  </div>
+</section>
+
+<section class="price band" id="price" aria-labelledby="h-price">
+  <div class="mark" aria-hidden="true">Price</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp">料金</span><span class="en" aria-hidden="true">PRICE</span></div>
+    <h2 class="ttl" id="h-price">料金は月額固定のみ。成功報酬はいただきません</h2>
+    <div class="pgrid">
+      <div class="ptag">
+        <div class="per">月額</div>
+        <div class="amt">20万円<small>（税別）</small></div>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#3a3932"/><path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>料金は月額のみで、<b>成功報酬はありません</b></span></li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#3a3932"/><path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>最低期間は3ヶ月です</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#3a3932"/><path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3ヶ月以降は、月単位で継続・終了を選べます</span></li>
+        </ul>
+      </div>
+      <div class="cmp">
+        <h3>年収700万円の人材を採用する場合の費用</h3>
+        <div class="bars">
+          <div class="bar">
+            <div class="lab"><span>この採用支援（月額・成功報酬なし）</span><b>20万円／月</b></div>
+            <div class="track"><div class="fill us" style="width:8.2%"></div></div>
+          </div>
+          <div class="bar">
+            <div class="lab"><span>一般的な人材紹介会社の成功報酬（1名採用ごと）</span><b>約210万〜245万円</b></div>
+            <div class="track"><div class="fill hi" style="width:100%"></div><div class="fill lo" style="width:85.7%"></div></div>
+          </div>
+        </div>
+        <p class="note">一般的な人材紹介会社の成功報酬は、採用した人の年収の30〜35%です。年収700万円の人を採用すると、約210万〜245万円がかかります。この採用支援は月額20万円（税別）の固定料金のみで、採用が決まっても追加の費用は発生しません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case band" id="case" aria-labelledby="h-case">
+  <div class="mark" aria-hidden="true">Works</div>
+  <div class="wrap">
+    <div>
+      <div class="sh"><span class="jp">実績</span><span class="en" aria-hidden="true">WORKS</span></div>
+      <h2 class="ttl" id="h-case">外資系ブランドの日本法人で、マネージャーの採用決定まで支援しました</h2>
+      <p class="lead">従業員11名の日本法人で、日本市場のマーケティングを担うマネージャーの採用支援を担当しました。最終面談の候補者2名を提案し、採用決定まで伴走しました。</p>
+    </div>
+    <div class="cbox">
+      <dl>
+        <dt>支援先</dt><dd>外資系筆記具ブランド 日本法人（従業員11名）</dd>
+        <dt>採用職種</dt><dd>日本市場マーケティングマネージャー</dd>
+        <dt>提案</dt><dd>最終面談の候補者2名</dd>
+        <dt>結果</dt><dd class="big">採用決定</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="flow band" id="flow" aria-labelledby="h-flow">
+  <div class="mark" aria-hidden="true">Flow</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp">進め方</span><span class="en" aria-hidden="true">FLOW</span></div>
+    <h2 class="ttl" id="h-flow">無料ヒアリングから、入社まで伴走します</h2>
+    <ol class="steps">
+      <li class="free"><h3>30分の無料ヒアリング</h3><p>採用の現状や困っていることをお聞きします。</p></li>
+      <li><h3>求人の設計</h3><p>どんな人に来てほしいかを整理し、求人の形にします。</p></li>
+      <li><h3>候補者の探索と面談調整</h3><p>候補者を探して声をかけ、面談の日程を調整します。</p></li>
+      <li><h3>面談と評価の整理</h3><p>面談で見えた評価を整理し、判断の材料にまとめます。</p></li>
+      <li><h3>条件提示・入社までの伴走</h3><p>条件提示から入社まで、最後まで一緒に進めます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="prof band" id="profile" aria-labelledby="h-prof">
+  <div class="diag" aria-hidden="true"></div>
+  <div class="mark" aria-hidden="true">Profile</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp">提供者プロフィール</span><span class="en" aria-hidden="true">PROFILE</span></div>
+    <div class="pgrid2">
+      <div>
+        <p class="role">株式会社WiRM 代表／元リクルート</p>
+        <h2 class="name" id="h-prof">桂 陸人<small>かつら りくと</small></h2>
+        <div class="badge"><span class="num" aria-hidden="true">10</span><b>元サンフレッチェ広島ユース <span class="nw">背番号10</span></b><span>U-14〜U-18 世代別日本代表</span></div>
+        <div class="sns">
+          <a href="https://x.com/rikuto10sfc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.3l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>X（@rikuto10sfc）</a>
+          <a href="https://www.instagram.com/rikuto.10" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Instagram（@rikuto.10）</a>
+        </div>
+      </div>
+      <div>
+        <ol class="tl">
+          <li class="star"><h3>サンフレッチェ広島ユース <span class="nw">背番号10</span></h3><p>サンフレッチェ広島ユースで10番を背負ってプレー。U-14〜U-18の世代別日本代表にも選出されました。</p></li>
+          <li><h3>順天堂大学蹴球部</h3><p>大学では順天堂大学蹴球部でプレーしました。</p></li>
+          <li><h3>リクルートへ</h3><p>プロの道を断念した後、大手人材会社のリクルートに勤務しました。</p></li>
+          <li><h3>独立・起業</h3><p>リクルートを経て独立し、起業しました。</p></li>
+          <li><h3>株式会社WiRM 代表</h3><p>サッカーのパーソナルレッスンと、子どもが自分で考える力を育てるプログラム「じりつLABO」を運営しています。</p></li>
+        </ol>
+        <div class="why">
+          <h3>採用する側の実感があります</h3>
+          <p>自分で会社を経営し、採用も自分で行ってきました。本業を抱えながら採用を進める難しさを、経営者として身をもって知っています。だからこそ、人事担当がいない会社の採用を、同じ目線で引き受けます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq band" id="faq" aria-labelledby="h-faq">
+  <div class="mark" aria-hidden="true">Q&amp;A</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp" id="h-faq">よくある質問</span><span class="en" aria-hidden="true">FAQ</span></div>
+    <div class="qa">
+      <details><summary>人材紹介会社より費用を抑えられるのはなぜですか？</summary><div class="a">成功報酬型をとらず、月額固定の料金だけでお引き受けしているためです。採用が決まっても、採用した人の年収に応じた報酬は発生しません。</div></details>
+      <details><summary>最低期間が3ヶ月なのはなぜですか？</summary><div class="a">求人の設計から候補者探し、面談を経て、採用活動が成果として形になるまでには一定の期間がかかります。その期間として、最低3ヶ月をお願いしています。</div></details>
+      <details><summary>どんな職種でも対応できますか？</summary><div class="a">職種や採用の条件によって、進め方や対応できる範囲が変わります。まずは無料ヒアリングで採用の現状をお聞きし、お手伝いできるかどうかを確認させてください。</div></details>
+      <details><summary>3ヶ月を過ぎたら、どうなりますか？</summary><div class="a">3ヶ月以降は月単位で、継続するか終了するかを選んでいただけます。</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta band" id="contact" aria-labelledby="h-cta">
+  <div class="mark" aria-hidden="true">Contact</div>
+  <div class="wrap">
+    <div class="sh"><span class="jp">お問い合わせ</span><span class="en" aria-hidden="true">CONTACT</span></div>
+    <h2 class="ttl" id="h-cta">まずは30分、採用の現状をお聞かせください</h2>
+    <p class="lead">無料ヒアリングのご相談は、メールまたはお電話で受け付けています。</p>
+    <div class="cbtns">
+      <a class="btn be" href="mailto:rikuto.katsura.2000@gmail.com?subject=%E6%8E%A1%E7%94%A8%E6%94%AF%E6%8F%B4%E3%81%AE%E7%9B%B8%E8%AB%87"><span><small>件名「採用支援の相談」</small>メールで相談する</span></a>
+      <a class="btn wh" href="tel:08062669160"><span><small>お電話でも受け付けています</small>電話で相談する</span></a>
+    </div>
+    <p class="mail">メール：<a href="mailto:rikuto.katsura.2000@gmail.com?subject=%E6%8E%A1%E7%94%A8%E6%94%AF%E6%8F%B4%E3%81%AE%E7%9B%B8%E8%AB%87">rikuto.katsura.2000@gmail.com</a><br>電話：<a href="tel:08062669160">080-6266-9160</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer><span class="en">Recruit Support</span>© 桂 陸人</footer>
+
+<div class="floats"><a class="float ph" href="tel:08062669160" aria-label="電話で相談する（080-6266-9160）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .5 1.3 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.3.5 3c-.1 1.3-1.2 2.3-2.5 2.2C10.4 19 5 13.6 4.4 6c-.1-1.3.9-2.4 2.2-2.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>電話</span></a><a class="float" href="mailto:rikuto.katsura.2000@gmail.com?subject=%E6%8E%A1%E7%94%A8%E6%94%AF%E6%8F%B4%E3%81%AE%E7%9B%B8%E8%AB%87"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>メールで無料相談</a></div>
+
+<script>
+{
+  const icon = {
+    doc:'<path d="M12 6h14l8 8v24H12z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 6v8h8M17 22h12M17 28h12M17 34h7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+    find:'<circle cx="20" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M27.5 27.5L37 37" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="18" r="3.2" fill="currentColor"/><path d="M14.5 25a5.5 4 0 0 1 11 0" fill="currentColor"/>',
+    mail:'<rect x="6" y="11" width="32" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M7 13l15 11 15-11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
+    cal:'<rect x="7" y="10" width="30" height="27" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M7 18h30M15 6v8M29 6v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 27l4 4 8-8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
+    note:'<rect x="9" y="7" width="26" height="31" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 16h14M15 23h14M15 30h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M29 31l2.5 2.5L36 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
+    hand:'<path d="M6 26l9-8 7 3 8-6 8 7-12 10-9-1-5 3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M22 21l-5 5 3 2 6-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>'
+  };
+  const items = [
+    ['doc','求人票の作成・掲載','仕事内容や求める人物像を整理して求人票にまとめ、掲載まで行います。'],
+    ['find','候補者の探索（スカウト）','応募を待つだけでなく、こちらから候補者を探して声をかけます。'],
+    ['mail','応募対応','応募者への連絡や返信を、会社に代わって行います。'],
+    ['cal','面談調整','候補者と社内の日程を調整し、面談の段取りを整えます。'],
+    ['note','面談後の評価の整理','面談で見えた評価や気になる点を整理し、判断しやすい形にまとめます。'],
+    ['hand','条件提示までの伴走','採用したい候補者への条件提示まで、一緒に進めます。']
+  ];
+  document.getElementById('svc').innerHTML = items.map(([k,t,d]) =>
+    `<div><svg class="ic" viewBox="0 0 44 44" aria-hidden="true">${icon[k]}</svg><h3>${t}</h3><p>${d}</p></div>`
+  ).join('');
+}
+</script>
+</body>
+</html>
