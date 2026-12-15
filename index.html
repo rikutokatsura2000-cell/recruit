@@ -356,6 +356,15 @@ footer .en{font-size:18px;color:#fff;display:block}
       <div class="ptag">
         <div class="per">月額</div>
         <div class="amt">20万円<small>（税別）</small></div>
+        <!-- CAMPAIGN 2026-12 START: 2027-01-01 0:00(JST)以降は自動で非表示。不要になったらこのSTART〜ENDの間を丸ごと削除 -->
+        <style>.camp{margin-top:18px;border:1.5px solid var(--beige);border-radius:4px;padding:14px 16px;background:var(--paper);font-size:14px;line-height:1.8}.camp .cb{display:inline-block;background:var(--beige);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.04em;border-radius:2px;padding:1px 10px;margin-bottom:6px}.camp p{margin:0}.camp .cs{color:var(--sub);font-size:13px}</style>
+        <div class="camp" id="campaign-202612" hidden>
+          <span class="cb">期間限定キャンペーン</span>
+          <p>2026年12月中にお申し込みいただいた場合に限り、初月のみ15万円（税別）でご提供いたします。</p>
+          <p class="cs">（2ヶ月目以降は通常価格の月額20万円（税別）です）</p>
+        </div>
+        <script>if(Date.now()<Date.parse("2027-01-01T00:00:00+09:00"))document.getElementById("campaign-202612").hidden=false;</script>
+        <!-- CAMPAIGN 2026-12 END -->
         <ul>
           <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#3a3932"/><path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>料金は月額のみで、<b>成功報酬はありません</b></span></li>
           <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#3a3932"/><path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>最低期間は3ヶ月です</span></li>
